@@ -1,0 +1,12 @@
+package HomeWork_Lab7.transport
+
+class Teleport(name: String, speed: Int, capacity: Int) : Transport(name, speed, capacity) {
+
+    override fun move() {
+        println("Телепорт $name мгновенно перемещается в другое место")
+    }
+
+    override fun specialAbility() {
+        println("$name нужна мана для активации, мгновенное перемещение")
+    }
+}
